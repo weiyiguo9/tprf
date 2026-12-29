@@ -101,7 +101,9 @@ namespace triqs_tprf {
          F^{\mathrm{s/t}}_{cd}(\tau, \mathbf{r})\,,
      \f]
 
-     and then the static gap
+     and then the static gap. On a Matsubara mesh the equal-time value
+     is the finite sum \f$\beta^{-1}\sum_{i\nu} F(i\nu,\mathbf{r})\f$,
+     without extrapolating the high-frequency tail of the trial vector.
 
      \f[
          \Delta^{\mathrm{s/t}, \mathrm{static}}_{\bar{a}\bar{b}}(\mathbf{r})

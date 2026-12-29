@@ -50,6 +50,7 @@ set(all_tests
   add_fake_bosonic_mesh  
   eliashberg/preprocessing_gamma
   eliashberg/gamma_creation
+  eliashberg/rpa_finite_window
   eliashberg/solve_eliashberg_functionality
   eliashberg/semi_random_initial_delta
   eliashberg/product_summation_vs_fft
